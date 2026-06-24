@@ -1,0 +1,33 @@
+# Local Python environments
+venv/
+.venv/
+env/
+.uv-cache/
+
+# Python cache/build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# IDE/editor metadata
+.idea/
+.vscode/
+
+# Runtime logs
+*.log
+geckodriver.log
+
+# OS metadata
+.DS_Store
+Thumbs.db

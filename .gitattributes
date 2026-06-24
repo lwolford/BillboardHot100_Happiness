@@ -1,0 +1,5 @@
+*.csv text
+*.jpg binary
+*.otf binary
+*.png binary
+*.xlsx binary
